@@ -1,0 +1,34 @@
+@inproceedings{10.5555/3545946.3598900,
+author = {Bara, Jacques and Pilgrim, Charlie and Turrini, Paolo and Zhydkov, Stanislav},
+title = {The Grapevine Web: Analysing the Spread of False Information in Social Networks with Corrupted Sources},
+year = {2023},
+isbn = {9781450394321},
+publisher = {International Foundation for Autonomous Agents and Multiagent Systems},
+address = {Richland, SC},
+abstract = {We study the problem of noisy information propagation in networks, where a small number of sources send messages across the network and agents use Bayesian updates to make inferences about the state of the world from the received messages. We provide upper bounds on the total number of sources necessary for learning on a given network and refine the bound in the case of small-world networks. We then extend the model to include an adversarial attacker, who can corrupt some of the information sources. We find that there is an optimal greedy attacking strategy in the case of a single learner, while the multi-learner case is not always solved optimally using greedy approaches. However, despite the influence function not being submodular, we show that the greedy algorithm performs well in practice. We also show that much simpler heuristics, which only look at centrality measures, can also provide a good basis to calculate successful attacking strategies. Finally we analyse the loss of optimality in the case when the attacker has incomplete information about the network and has to estimate the influence of source corruption heuristically. We use real-world social networks, as well as random network models, to empirically evaluate the effectiveness of attacking strategies and suggest a variety of measures to counteract them.},
+booktitle = {Proceedings of the 2023 International Conference on Autonomous Agents and Multiagent Systems},
+pages = {2234–2242},
+numpages = {9},
+keywords = {centrality measures, greedy algorithm, heuristics, misinformation, social networks},
+location = {London, United Kingdom},
+series = {AAMAS '23}
+}
+
+@inproceedings{10.1145/3618257.3624844,
+author = {Kunze, Ike and Sander, Constantin and Wehrle, Klaus},
+title = {Does It Spin? On the Adoption and Use of QUIC's Spin Bit},
+year = {2023},
+isbn = {9798400703829},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3618257.3624844},
+doi = {10.1145/3618257.3624844},
+abstract = {Encrypted QUIC traffic complicates network management as traditional transport layer semantics can no longer be used for RTT or packet loss measurements. Addressing this challenge, QUIC includes an optional, carefully designed mechanism: the spin bit. While its capabilities have already been studied in test settings, its real-world usefulness and adoption are unknown. In this paper, we thus investigate the spin bit's deployment and utility on the web.Analyzing our long-term measurements of more than 200 M domains, we find that the spin bit is enabled on ~10\% of those with QUIC support and for ~50\% / 60\% of the underlying IPv4 / IPv6 hosts. The support is mainly driven by medium-sized cloud providers while most hyperscalers do not implement it. Assessing the utility of spin bit RTT measurements, the theoretical issue of reordering does not significantly manifest in our study and the spin bit provides accurate estimates for around 30.5\% of connections using the mechanism, but drastically overestimates the RTT for another 51.7\%. Overall, we conclude that the spin bit, even though an optional feature, indeed sees use in the wild and is able to provide reasonable RTT estimates for a solid share of QUIC connections, but requires solutions for making its measurements more robust.},
+booktitle = {Proceedings of the 2023 ACM on Internet Measurement Conference},
+pages = {554–560},
+numpages = {7},
+keywords = {internet measurements, quic, spin bit},
+location = {Montreal QC, Canada},
+series = {IMC '23}
+}
+

@@ -1,0 +1,112 @@
+@inproceedings{10.1145/3661167.3661179,
+author = {Di Meglio, Sergio and Starace, Luigi Libero Lucio},
+title = {Towards Predicting Fragility in End-to-End Web Tests},
+year = {2024},
+isbn = {9798400717017},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3661167.3661179},
+doi = {10.1145/3661167.3661179},
+abstract = {Automated end-to-end web tests are typically implemented as scripts that leverage dedicated libraries to simulate user interactions with web pages in a remotely controlled web browser. These tests are crucial for ensuring the functionality and reliability of web applications, as well as confirming non-regression on new releases. Still, as web applications evolve, maintaining the end-to-end test code is one of the main challenges faced by practitioners. Indeed, even minor alterations in web pages can easily break existing test code, rendering it unable to correctly locate and interact with web page elements. This issue is commonly known as web test fragility. Many works in the literature have investigated the root causes of web test fragility and proposed approaches to repair these tests automatically or to produce more robust tests. In this short paper, we tackle the fragility problem from a different perspective. Rather than trying to repair broken tests, the proposal we are currently working on aims at estimating the extent to which a web test is prone to breakage, by considering both the source code of the web test and the web pages of the application under test. We envision that our proposal could offer substantial benefits to web testing processes, allowing testers to improve their test suites before breakages occur, saving time and money in the process. Preliminary experiments we conducted on an open-source web application showed that the computed fragility scores are highly correlated with test breakages in subsequent web application versions.},
+booktitle = {Proceedings of the 28th International Conference on Evaluation and Assessment in Software Engineering},
+pages = {387–392},
+numpages = {6},
+keywords = {end-to-end testing, test fragility, web testing},
+location = {Salerno, Italy},
+series = {EASE '24}
+}
+
+@inproceedings{10.1145/3611643.3616324,
+author = {Qi, Xiaofang and Qian, Xiang and Li, Yanhui},
+title = {Semantic Test Repair for Web Applications},
+year = {2023},
+isbn = {9798400703270},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3611643.3616324},
+doi = {10.1145/3611643.3616324},
+abstract = {Automation testing is widely used in the functional testing of web applications. However, during the evolution of web applications, such web test scripts tend to break. It is essential to repair such broken test scripts to make regression testing run successfully. As manual repairing is time-consuming and expensive, researchers focus on automatic repairing techniques. Empirical study shows that the web element locator is the leading cause of web test breakages. Most existing repair techniques utilize Document Object Model attributes or visual appearances of elements to find their location but neglect their semantic information. This paper proposes a novel semantic repair technique called Semantic Test Repair (Semter) for web test repair. Our approach captures relevant semantic information from test executions on the application’s basic version and locates target elements by calculating semantic similarity between elements to repair tests. Our approach can also repair test workflow due to web page additions or deletions by a local exploration in the updated version. We evaluated the efficacy of our technique on six real-world web applications compared with three baselines. Experimental results show that Semter achieves an 84\% average repair ratio within an acceptable time cost, significantly outperforming the state-of-the-art web test repair techniques.},
+booktitle = {Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering},
+pages = {1190–1202},
+numpages = {13},
+keywords = {GUI Testing, Semantic Similarity, Test Repair, Web Testing},
+location = {San Francisco, CA, USA},
+series = {ESEC/FSE 2023}
+}
+
+@inproceedings{10.1145/3678869.3685684,
+author = {Clerissi, Diego and Leotta, Maurizio and Ricca, Filippo},
+title = {A Gaming Quest to Improve Web Locators Robustness},
+year = {2024},
+isbn = {9798400711138},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3678869.3685684},
+doi = {10.1145/3678869.3685684},
+abstract = {Web applications have become fundamental to our lives, thus testing methods ensuring their quality are essential. Usually, Web test automation frameworks and tools use locators to interact with the GUI, serving as hooks to the widgets within Web pages. However, locators are known to be one of the most significant points of fragility in Web testing, due to their susceptibility to rapid software evolution impacting the Web pages structure. While gamification strategies have been recently incorporated into the Web testing process to increase testers engagement, by means of tasks and rewards tailored around test activities, they have not yet been applied to locators robustness. 
+ 
+
+ 
+In this paper, we introduce TestQuest, a tool under development that adapts gamification to improve locators robustness, by employing evaluation metrics and best practices designed to make testing via locators more engaging for testers, potentially enhancing the overall test quality.},
+booktitle = {Proceedings of the 3rd ACM International Workshop on Gamification in Software Development, Verification, and Validation},
+pages = {10–17},
+numpages = {8},
+keywords = {Gamification, Locator, Page Object, Test Robustness, Web Testing},
+location = {Vienna, Austria},
+series = {Gamify 2024}
+}
+
+@inproceedings{10.1145/3661167.3661192,
+author = {Leotta, Maurizio and Yousaf, Hafiz Zeeshan and Ricca, Filippo and Garcia, Boni},
+title = {AI-Generated Test Scripts for Web E2E Testing with ChatGPT and Copilot: A Preliminary Study},
+year = {2024},
+isbn = {9798400717017},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3661167.3661192},
+doi = {10.1145/3661167.3661192},
+abstract = {Automated testing is vital for ensuring the reliability of web applications. This paper presents a preliminary study on leveraging artificial intelligence (AI) models, specifically ChatGPT and Github Copilot, to generate test scripts for web end-to-end testing. Through experimentation, we evaluated the feasibility and effectiveness of AI language models in generating test scripts based on natural language descriptions of user interactions with web applications. Our preliminary results show that AI-based generation generally provides an advantage over fully manual test scripts development. Starting from test cases clearly defined in Gherkin, a reduction in development time is always observable. In some cases, this reduction is statistically significant (e.g., Manual vs. a particular use of ChatGPT). These results are valid provided that the tester has some skills in manual test script development and is therefore able to modify the code produced by the AI-generation tools. This study contributes to the exploration of AI-driven solutions in web test scripts generation and lays the foundation for future research in this domain.},
+booktitle = {Proceedings of the 28th International Conference on Evaluation and Assessment in Software Engineering},
+pages = {339–344},
+numpages = {6},
+keywords = {ChatGPT, E2E Testing, Empirical Study., GitHub Copilot, LLM, Selenium WebDriver, Test Automation},
+location = {Salerno, Italy},
+series = {EASE '24}
+}
+
+@inproceedings{10.1145/3594739.3612880,
+author = {Castillo-Olea, Cristian},
+title = {A Technological Platform to Support Monitoring of Patients with Schizophrenia},
+year = {2023},
+isbn = {9798400702006},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3594739.3612880},
+doi = {10.1145/3594739.3612880},
+abstract = {Mental health from the pandemic generated in 2019 with SARSCOV19, has increased, likewise contributed to relapse and exacerbation of mental health symptoms in diagnosed patients. In addition, individuals with a recent diagnosis of a mental disorder were found to have a higher risk of COVID-19 infection and also a higher frequency of adverse outcomes, representing an additional risk factor for worsening mental health. The aim of this research is to develop a technological solution is the development and implementation of a web platform and a mobile application to assist and support the therapeutic work related to schizophrenia, both in its aspect of continuous assessment, as well as intervention in different areas. A mobile application is developed to be used to send the tests to the patients in order to evaluate their mental state and, in this way, to foresee possible relapses. A web application was developed for doctors to administer users and ask questions together with the consultation of test results. As result, an average of 87.11 was obtained in the SUS test of the application and 78.54 in the web test. This test evaluates usability and a score higher than 68 is considered good.},
+booktitle = {Adjunct Proceedings of the 2023 ACM International Joint Conference on Pervasive and Ubiquitous Computing \&amp; the 2023 ACM International Symposium on Wearable Computing},
+pages = {655–657},
+numpages = {3},
+keywords = {Technological platform, intervention, mental health},
+location = {Cancun, Quintana Roo, Mexico},
+series = {UbiComp/ISWC '23 Adjunct}
+}
+
+@inproceedings{10.1145/3551349.3556913,
+author = {Macklon, Finlay and Taesiri, Mohammad Reza and Viggiato, Markos and Antoszko, Stefan and Romanova, Natalia and Paas, Dale and Bezemer, Cor-Paul},
+title = {Automatically Detecting Visual Bugs in HTML5 Canvas Games},
+year = {2023},
+isbn = {9781450394758},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3551349.3556913},
+doi = {10.1145/3551349.3556913},
+abstract = {The HTML5 &lt;canvas&gt; is used to display high quality graphics in web applications such as web games (i.e., &lt;canvas&gt; games). However, automatically testing &lt;canvas&gt; games is not possible with existing web testing techniques and tools, and manual testing is laborious. Many widely used web testing tools rely on the Document Object Model (DOM) to drive web test automation, but the contents of the &lt;canvas&gt; are not represented in the DOM. The main alternative approach, snapshot testing, involves comparing oracle snapshot images with test-time snapshot images using an image similarity metric to catch visual bugs, i.e., bugs in the graphics of the web application. However, creating and maintaining oracle snapshot images for &lt;canvas&gt; games is onerous, defeating the purpose of test automation. In this paper, we present a novel approach to automatically detect visual bugs in &lt;canvas&gt; games. By leveraging an internal representation of objects on the &lt;canvas&gt;, we decompose snapshot images into a set of object images, each of which is compared with a respective oracle asset (e.g., a sprite) using four similarity metrics: percentage overlap, mean squared error, structural similarity, and embedding similarity. We evaluate our approach by injecting 24 visual bugs into a custom &lt;canvas&gt; game, and find that our approach achieves an accuracy of 100\%, compared to an accuracy of 44.6\% with traditional snapshot testing.},
+booktitle = {Proceedings of the 37th IEEE/ACM International Conference on Automated Software Engineering},
+articleno = {15},
+numpages = {11},
+keywords = {web games, visual bugs, test automation, HTML canvas},
+location = {Rochester, MI, USA},
+series = {ASE '22}
+}
+

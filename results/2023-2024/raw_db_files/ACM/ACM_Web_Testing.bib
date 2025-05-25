@@ -1,0 +1,162 @@
+@inproceedings{10.1145/3691620.3694983,
+author = {Fan, Yujia and Wang, Sinan and Fei, Zebang and Qin, Yao and Li, Huaxuan and Liu, Yepang},
+title = {Can Cooperative Multi-Agent Reinforcement Learning Boost Automatic Web Testing? An Exploratory Study},
+year = {2024},
+isbn = {9798400712487},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3691620.3694983},
+doi = {10.1145/3691620.3694983},
+abstract = {Reinforcement learning (RL)-based web GUI testing techniques have attracted significant attention in both academia and industry due to their ability to facilitate automatic and intelligent exploration of websites under test. Yet, the existing approaches that leverage a single RL agent often struggle to comprehensively explore the vast state space of large-scale websites with complex structures and dynamic content. Observing this phenomenon and recognizing the benefit of multiple agents, we explore the use of Multi-Agent RL (MARL) algorithms for automatic web GUI testing, aiming to improve test efficiency and coverage. However, how to share information among different agents to avoid redundant actions and achieve effective cooperation is a non-trivial problem. To address the challenge, we propose the first MARL-based web GUI testing system, MARG, which coordinates multiple testing agents to efficiently explore a website under test. To share testing experience among different agents, we have designed two data sharing schemes: one centralized scheme with a shared Q-table to facilitate efficient communication, and another distributed scheme with data exchange to decrease the overhead of maintaining Q-tables. We have evaluated MARG on nine popular real-world websites. When configuring with five agents, MARG achieves an average increase of 4.34 and 3.89 times in the number of explored states, as well as a corresponding increase of 4.03 and 3.76 times in the number of detected failures, respectively, when compared to two state-of-the-art approaches. Additionally, compared to independently running the same number of agents, MARG can explore 36.42\% more unique web states. These results demonstrate the usefulness of MARL in enhancing the efficiency and performance of web GUI testing tasks.},
+booktitle = {Proceedings of the 39th IEEE/ACM International Conference on Automated Software Engineering},
+pages = {14–26},
+numpages = {13},
+keywords = {web testing, multi-agent reinforcement learning, automatic GUI testing, information sharing},
+location = {Sacramento, CA, USA},
+series = {ASE '24}
+}
+
+@inproceedings{10.1145/3678869.3685684,
+author = {Clerissi, Diego and Leotta, Maurizio and Ricca, Filippo},
+title = {A Gaming Quest to Improve Web Locators Robustness},
+year = {2024},
+isbn = {9798400711138},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3678869.3685684},
+doi = {10.1145/3678869.3685684},
+abstract = {Web applications have become fundamental to our lives, thus testing methods ensuring their quality are essential. Usually, Web test automation frameworks and tools use locators to interact with the GUI, serving as hooks to the widgets within Web pages. However, locators are known to be one of the most significant points of fragility in Web testing, due to their susceptibility to rapid software evolution impacting the Web pages structure. While gamification strategies have been recently incorporated into the Web testing process to increase testers engagement, by means of tasks and rewards tailored around test activities, they have not yet been applied to locators robustness. 
+ 
+
+ 
+In this paper, we introduce TestQuest, a tool under development that adapts gamification to improve locators robustness, by employing evaluation metrics and best practices designed to make testing via locators more engaging for testers, potentially enhancing the overall test quality.},
+booktitle = {Proceedings of the 3rd ACM International Workshop on Gamification in Software Development, Verification, and Validation},
+pages = {10–17},
+numpages = {8},
+keywords = {Gamification, Locator, Page Object, Test Robustness, Web Testing},
+location = {Vienna, Austria},
+series = {Gamify 2024}
+}
+
+@inproceedings{10.1145/3661167.3661179,
+author = {Di Meglio, Sergio and Starace, Luigi Libero Lucio},
+title = {Towards Predicting Fragility in End-to-End Web Tests},
+year = {2024},
+isbn = {9798400717017},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3661167.3661179},
+doi = {10.1145/3661167.3661179},
+abstract = {Automated end-to-end web tests are typically implemented as scripts that leverage dedicated libraries to simulate user interactions with web pages in a remotely controlled web browser. These tests are crucial for ensuring the functionality and reliability of web applications, as well as confirming non-regression on new releases. Still, as web applications evolve, maintaining the end-to-end test code is one of the main challenges faced by practitioners. Indeed, even minor alterations in web pages can easily break existing test code, rendering it unable to correctly locate and interact with web page elements. This issue is commonly known as web test fragility. Many works in the literature have investigated the root causes of web test fragility and proposed approaches to repair these tests automatically or to produce more robust tests. In this short paper, we tackle the fragility problem from a different perspective. Rather than trying to repair broken tests, the proposal we are currently working on aims at estimating the extent to which a web test is prone to breakage, by considering both the source code of the web test and the web pages of the application under test. We envision that our proposal could offer substantial benefits to web testing processes, allowing testers to improve their test suites before breakages occur, saving time and money in the process. Preliminary experiments we conducted on an open-source web application showed that the computed fragility scores are highly correlated with test breakages in subsequent web application versions.},
+booktitle = {Proceedings of the 28th International Conference on Evaluation and Assessment in Software Engineering},
+pages = {387–392},
+numpages = {6},
+keywords = {end-to-end testing, test fragility, web testing},
+location = {Salerno, Italy},
+series = {EASE '24}
+}
+
+@inproceedings{10.1109/ASE56229.2023.00048,
+author = {Lin, Yuanzhang and Wen, Guoyao and Gao, Xiang},
+title = {Automated Fixing of Web UI Tests via Iterative Element Matching},
+year = {2024},
+isbn = {9798350329964},
+publisher = {IEEE Press},
+url = {https://doi.org/10.1109/ASE56229.2023.00048},
+doi = {10.1109/ASE56229.2023.00048},
+abstract = {Web UI test cases are used for the automatic testing of web applications. When a web application is updated, these UI tests should also be updated for regression testing of the new version of web application. With the rapid evolution, updating UI tests is a tedious and time-consuming task. To solve these problems, automatically repairing web UI tests has gained increasing attention recently. To repair web UI tests, the most important step is to match the UI elements before and after the web page update. Existing work matches UI elements according to visual information, attributes value, or Document Object Model (DOM) structures. However, they either achieve low element matching accuracy or only work on simple UI tests. To solve these problems, we proposed UITestFix, an approach based on a novel iterative matching algorithm for improving the accuracy of matching UI elements. UITestFix is designed based on two main insights: (1) beyond attribute and DOM structures, the relations between different elements can also guide the matching process, and (2) the matching results of previous iterations could guide the matching of the current iteration. Our evaluation of publicly available datasets and two industrial apps shows that UITestFix outperforms four existing approaches by achieving more accurate element matching and producing more correct fixes.},
+booktitle = {Proceedings of the 38th IEEE/ACM International Conference on Automated Software Engineering},
+pages = {1188–1199},
+numpages = {12},
+keywords = {iterative element matching, web testing, test repair},
+location = {Echternach, Luxembourg},
+series = {ASE '23}
+}
+
+@inproceedings{10.1145/3611643.3616324,
+author = {Qi, Xiaofang and Qian, Xiang and Li, Yanhui},
+title = {Semantic Test Repair for Web Applications},
+year = {2023},
+isbn = {9798400703270},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3611643.3616324},
+doi = {10.1145/3611643.3616324},
+abstract = {Automation testing is widely used in the functional testing of web applications. However, during the evolution of web applications, such web test scripts tend to break. It is essential to repair such broken test scripts to make regression testing run successfully. As manual repairing is time-consuming and expensive, researchers focus on automatic repairing techniques. Empirical study shows that the web element locator is the leading cause of web test breakages. Most existing repair techniques utilize Document Object Model attributes or visual appearances of elements to find their location but neglect their semantic information. This paper proposes a novel semantic repair technique called Semantic Test Repair (Semter) for web test repair. Our approach captures relevant semantic information from test executions on the application’s basic version and locates target elements by calculating semantic similarity between elements to repair tests. Our approach can also repair test workflow due to web page additions or deletions by a local exploration in the updated version. We evaluated the efficacy of our technique on six real-world web applications compared with three baselines. Experimental results show that Semter achieves an 84\% average repair ratio within an acceptable time cost, significantly outperforming the state-of-the-art web test repair techniques.},
+booktitle = {Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering},
+pages = {1190–1202},
+numpages = {13},
+keywords = {GUI Testing, Semantic Similarity, Test Repair, Web Testing},
+location = {San Francisco, CA, USA},
+series = {ESEC/FSE 2023}
+}
+
+@inproceedings{10.1109/ICSE-Companion58688.2023.00024,
+author = {Mobilio, Marco and Clerissi, Diego and Denaro, Giovanni and Mariani, Leonardo},
+title = {GUI Testing to the Power of Parallel Q-Learning},
+year = {2023},
+isbn = {9798350322637},
+publisher = {IEEE Press},
+url = {https://doi.org/10.1109/ICSE-Companion58688.2023.00024},
+doi = {10.1109/ICSE-Companion58688.2023.00024},
+abstract = {Q-learning is an attractive option for GUI testing, allowing for sophisticated test generation strategies that learn and exploit effective GUI interactions. However, learning comprehensive models requires long test sessions. This issue is exacerbated by the needs of both testers, who might want to run multiple testing sessions to fine-tune the test strategy to their applications under test, and researchers, who might want to experiment with multiple alternative approaches. To address these concerns, this paper presents GTPQL, a testing tool that supports GUI testing with a parallel deployment Q-learning, and that can be flexibly configured and extended with multiple state-space abstractions and Q-leaning variants.},
+booktitle = {Proceedings of the 45th International Conference on Software Engineering: Companion Proceedings},
+pages = {55–59},
+numpages = {5},
+keywords = {GUI testing, web testing, Q-learning},
+location = {Melbourne, Victoria, Australia},
+series = {ICSE '23}
+}
+
+@inproceedings{10.1145/3643796.3648459,
+author = {Garaccione, Giacomo and Fulcini, Tommaso and Stefanut Bodnarescul, Paolo and Coppola, Riccardo and Ardito, Luca},
+title = {Gamified GUI testing with Selenium in the IntelliJ IDE: A Prototype Plugin},
+year = {2024},
+isbn = {9798400705809},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3643796.3648459},
+doi = {10.1145/3643796.3648459},
+abstract = {Software testing is a crucial phase in software development, enabling the detection of issues and defects that may arise during the development process. Addressing these issues enhances software applications' quality, reliability, user experience, and performance. Graphical User Interface (GUI) testing, one such technique, involves mimicking a regular user's interactions with an application to identify defects. However, GUI testing is often underutilized due to its perceived repetitiveness, error-proneness, and lack of immediate feedback on test quality. In recent years, gamification---incorporating game elements in non-game contexts to boost interest, motivation, and engagement---has gained traction in various fields, including software engineering and education. This paper presents GIPGUT: a prototype of a gamification plugin for IntelliJ IDEA, an Integrated Development Environment (IDE) that supports scripted GUI testing. The plugin enhances testers' engagement with typically monotonous and tedious tasks through achievements, rewards, and profile customization. A preliminary prototype evaluation was conducted with a small group of users to assess its usability and the impact of gamification on the GUI testing process. The results indicate high usability and positive reception of the gamification elements. However, due to the limited sample size of participants, further research is necessary to understand the plugin's effectiveness fully.},
+booktitle = {Proceedings of the 1st ACM/IEEE Workshop on Integrated Development Environments},
+pages = {76–80},
+numpages = {5},
+keywords = {software testing, graphical user interface testing, gamification, integrated development environment, web testing},
+location = {Lisbon, Portugal},
+series = {IDE '24}
+}
+
+@inproceedings{10.1145/3551349.3556913,
+author = {Macklon, Finlay and Taesiri, Mohammad Reza and Viggiato, Markos and Antoszko, Stefan and Romanova, Natalia and Paas, Dale and Bezemer, Cor-Paul},
+title = {Automatically Detecting Visual Bugs in HTML5 Canvas Games},
+year = {2023},
+isbn = {9781450394758},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3551349.3556913},
+doi = {10.1145/3551349.3556913},
+abstract = {The HTML5 &lt;canvas&gt; is used to display high quality graphics in web applications such as web games (i.e., &lt;canvas&gt; games). However, automatically testing &lt;canvas&gt; games is not possible with existing web testing techniques and tools, and manual testing is laborious. Many widely used web testing tools rely on the Document Object Model (DOM) to drive web test automation, but the contents of the &lt;canvas&gt; are not represented in the DOM. The main alternative approach, snapshot testing, involves comparing oracle snapshot images with test-time snapshot images using an image similarity metric to catch visual bugs, i.e., bugs in the graphics of the web application. However, creating and maintaining oracle snapshot images for &lt;canvas&gt; games is onerous, defeating the purpose of test automation. In this paper, we present a novel approach to automatically detect visual bugs in &lt;canvas&gt; games. By leveraging an internal representation of objects on the &lt;canvas&gt;, we decompose snapshot images into a set of object images, each of which is compared with a respective oracle asset (e.g., a sprite) using four similarity metrics: percentage overlap, mean squared error, structural similarity, and embedding similarity. We evaluate our approach by injecting 24 visual bugs into a custom &lt;canvas&gt; game, and find that our approach achieves an accuracy of 100\%, compared to an accuracy of 44.6\% with traditional snapshot testing.},
+booktitle = {Proceedings of the 37th IEEE/ACM International Conference on Automated Software Engineering},
+articleno = {15},
+numpages = {11},
+keywords = {web games, visual bugs, test automation, HTML canvas},
+location = {Rochester, MI, USA},
+series = {ASE '22}
+}
+
+@article{10.1145/3695989,
+author = {Pei, Yu and Sohn, Jeongju and Habchi, Sarra and Papadakis, Mike},
+title = {Non-Flaky and Nearly-Optimal Time-based Treatment of Asynchronous Wait Web Tests},
+year = {2024},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+issn = {1049-331X},
+url = {https://doi.org/10.1145/3695989},
+doi = {10.1145/3695989},
+abstract = {Asynchronous waits are a common root cause of flaky tests and a major time-influential factor of web application testing. We build a dataset of 49 reproducible asynchronous wait flaky tests and their fixes from 26 open-source projects to study their characteristics in web testing. Our study reveals that developers adjusted wait time to address asynchronous wait flakiness in about 63\% of cases (31 out of 49), even when the underlying causes lie elsewhere. From this, we introduce TRaf, an automated time-based repair for asynchronous wait flakiness in web applications. TRaf determines appropriate wait times for asynchronous calls in web applications by analyzing code similarity and past change history. Its key insight is that efficient wait times can be inferred from the current or past codebase since developers tend to repeat similar mistakes. Our analysis shows that TRaf can statically suggest a shorter wait time to alleviate async wait flakiness immediately upon the detection, reducing test execution time by 11.1\% compared to the timeout values initially chosen by developers. With optional dynamic tuning, TRaf can reduce the execution time by 16.8\% in its initial refinement compared to developer-written patches and by 6.2\% compared to the post-refinements of these original patches. Overall, we sent 16 pull requests from our dataset, each fixing one test, to the developers. So far, three have been accepted by the developers.},
+note = {Just Accepted},
+journal = {ACM Trans. Softw. Eng. Methodol.},
+month = sep,
+keywords = {Flaky Test Failure, Automatic Program Repair, Web Front-end Tests}
+}
+
